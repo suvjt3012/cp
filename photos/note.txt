@@ -1,1 +1,2 @@
 
+https://github.com/ReVanced/GmsCore/releases/download/v0.3.13.3.250932/app.revanced.android.gms-250932006-user-signed.apk
